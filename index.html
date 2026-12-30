@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Whack-a-Mole Arcade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="game-container">
+
+    <header>
+        <p class="tag">🎮 ARCADE ZONE</p>
+        <h1>WHACK-A-MOLE!</h1>
+        <p class="subtitle">Catch the moles. Become the champion!</p>
+    </header>
+
+    <div class="stats">
+
+        <div class="stat-box">
+            <span>🏆 SCORE</span>
+            <strong>9 POINTS MAX</strong>
+        </div>
+
+        <div class="stat-box">
+            <span>🎯 TARGET</span>
+            <strong>9 MOLES</strong>
+        </div>
+
+        <div class="stat-box">
+            <span>⭐ LEVEL</span>
+            <strong>BEGINNER</strong>
+        </div>
+
+    </div>
+
+    <div class="timer-box">
+        <div class="timer-heading">
+            <span>⏳ TIME BAR</span>
+            <span>ARCADE MODE</span>
+        </div>
+        <div class="timer">
+            <div class="timer-fill"></div>
+        </div>
+        <p>Catch all 9 moles to complete the challenge!</p>
+    </div>
+
+    <h2 class="board-title">🎯 MOLE ARENA</h2>
+
+    <form class="game-board">
+
+        <div class="hole">
+            <input type="checkbox" id="m1">
+            <label for="m1" class="mole">🐹</label>
+        </div>
+
+        <div class="hole">
+            <input type="checkbox" id="m2">
+            <label for="m2" class="mole">🐹</label>
+        </div>
+
+        <div class="hole">
+            <input type="checkbox" id="m3">
+            <label for="m3" class="mole">🐹</label>
+        </div>
+
+        <div class="hole">
+            <input type="checkbox" id="m4">
+            <label for="m4" class="mole">🐹</label>
+        </div>
+
+        <div class="hole">
+            <input type="checkbox" id="m5">
+            <label for="m5" class="mole">🐹</label>
+        </div>
+
+        <div class="hole">
+            <input type="checkbox" id="m6">
+            <label for="m6" class="mole">🐹</label>
+        </div>
+
+        <div class="hole">
+            <input type="checkbox" id="m7">
+            <label for="m7" class="mole">🐹</label>
+        </div>
+
+        <div class="hole">
+            <input type="checkbox" id="m8">
+            <label for="m8" class="mole">🐹</label>
+        </div>
+
+        <div class="hole">
+            <input type="checkbox" id="m9">
+            <label for="m9" class="mole">🐹</label>
+        </div>
+
+        <div class="score-display">
+            <span>YOUR SCORE</span>
+            <strong class="score"></strong>
+        </div>
+
+        <button type="reset" class="restart">
+            🔄 PLAY AGAIN
+        </button>
+
+    </form>
+
+    <div class="win-screen">
+        <div class="celebration">🎉🏆🎉</div>
+        <h2>YOU ARE THE CHAMPION!</h2>
+        <p>AMAZING! YOU CAUGHT ALL 9 MOLES!</p>
+        <p class="win-message">PERFECT GAME! ⭐⭐⭐</p>
+        <button type="button" class="play-again"
+            onclick="document.getElementById('m1').form.reset()">
+            PLAY AGAIN
+        </button>
+    </div>
+
+    <details class="lose-demo">
+        <summary>Show game-over screen (demo)</summary>
+        <div class="lose-screen">
+            <h2>💔 GAME OVER!</h2>
+            <p>Better luck next time!</p>
+            <p>Practice and become the champion.</p>
+            <button type="button"
+                onclick="this.closest('details').open=false">
+                TRY AGAIN
+            </button>
+        </div>
+    </details>
+
+    <div class="instructions">
+        <h3>📖 HOW TO PLAY</h3>
+        <p>1. Click on the moles to catch them.</p>
+        <p>2. Each caught mole gives you one point.</p>
+        <p>3. Catch all 9 moles to win the game.</p>
+        <p>4. Press PLAY AGAIN to restart.</p>
+    </div>
+
+    <footer>
+        <p>MADE WITH ❤️ USING HTML & CSS</p>
+        <p>WAD MINI PROJECT | ARCADE EDITION</p>
+    </footer>
+
+</div>
+
+</body>
+</html>
